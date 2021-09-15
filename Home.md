@@ -22,5 +22,15 @@
      Rating system: users can rate their experience with the buyer and seller.
      Auction system: method in which users post their products and buyers bid money on them
 
+# 3. Description
 
+## 3.1 Product Components
+
+### 3.1.1 The Client
+The website will act as the client for this project. The client will allow users to log in / create an account to access the website. Once a user is logged in, they will be able to put up auctions for their items or bid on items. 
+
+### 3.1.2 The Server
+
+### 3.1.3 The Database
+User data and current auction listings will be stored in the database. User data that would need to be stored into the database would be: username, password, email, auction listings, and purchase history.
 
