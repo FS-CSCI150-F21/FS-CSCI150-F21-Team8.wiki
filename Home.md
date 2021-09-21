@@ -1,37 +1,40 @@
-# 1. Team Members
+# 1. Introduction
+## 1.1. Team Members
      Team Lead:    Daniel Adams
      Team Members: Gurleen Kaur
                    Brian Irineo
                    Francisco Ochoa
                    Whitney Brummet
-# 2. Introduction
-## 2.1 Purpose
+## 1.2 Purpose
      The Bulldog Auction House is a place where students can sell and buy their school 
      supplies. Students can bid on the items that are available on the website. The 
      purpose of this website is to make a website that allows students to easily find 
      school supplies at a better price and also get rid of the items that they no longer 
      need. They can sell books, lab supplies, old furniture, etc. 
-## 2.2 Scope
+## 1.3 Scope
      This website is mainly designed for college students and the students that are graduating. We will provide a website where only 
      authorized students can access the products and only authorized students can sell their product. They will have a rating system, where 
      they can rate their experience with the seller and the seller can rate their experience with the buyer, which will eventually help 
      determine fake accounts. It will be a way to remove fake and fraud accounts from the website.   
-## 2.3 Key Terms
+## 1.4 Key Terms
      Verified user: person who will verify their identity using their email. 
      Authorized user: person who can remove and manage the website. 
      Rating system: users can rate their experience with the buyer and seller.
      Auction system: method in which users post their products and buyers bid money on them
 
-# 3. Description
+# 2. Description
 
-## 3.1 Product Components
+## 2.1 Product Components
 
-### 3.1.1 The Client
+### 2.1.1 The Client
 The website will act as the client for this project. The client will allow users to log in / create an account to access the website. Once a user is logged in, they will be able to put up auctions for their items or bid on items. 
 
-### 3.1.2 The Server
+### 2.1.2 The Server
 The server will handle requests from the user and connect the client to the database i.e.(Login system, Registration, Listings).
 
-### 3.1.3 The Database
+### 2.1.3 The Database
 User data and current auction listings will be stored in the database. User data that would need to be stored into the database would be: username, password, email, auction listings, and purchase history.
 
+# 4. Requirements / Features
+
+# 5. Diagrams
