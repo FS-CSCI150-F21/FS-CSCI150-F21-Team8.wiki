@@ -53,7 +53,6 @@ User data and current auction listings will be stored in the database. User data
 
 ### 3.2.4 Product Browsing Filters
 * Description:  See 3.1.3
-* Dependency: 3.2.3
 
 ## 3.3 Sign In Center
 ### 3.3.1 Sign in
@@ -69,7 +68,19 @@ User data and current auction listings will be stored in the database. User data
 * Dependency: 3.1.1
 
 
-
+## 3.7 Help Page
+### 3.7.1 FAQ
+* Description: Frequently asked questions from buyers/sellers
+* Dependency: N/A
+### 3.7.2 Disclosure Information
+* Description: Contains licensing information
+* Dependency: N/A
+### 3.7.3 Return Policy
+* Description: Guidelines for returns and what constitutes a return
+* Dependency: N/A
+### 3.7.4 Website/Company Information
+* Description: All contact information concerning website
+* Dependency: N/A
 
 # 4. Prioritization
 
