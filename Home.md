@@ -53,6 +53,7 @@ User data and current auction listings will be stored in the database. User data
 
 ### 3.2.4 Product Browsing Filters
 * Description:  See 3.1.3
+* Dependency: 3.2.3
 
 ## 3.3 Sign In Center
 ### 3.3.1 Sign in
