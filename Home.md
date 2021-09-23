@@ -54,6 +54,20 @@ User data and current auction listings will be stored in the database. User data
 ### 3.2.4 Product Browsing Filters
 * Description:  See 4.1.3
 
+## 3.3 Sign In Center
+### 3.3.1 Sign in
+* Description: Users are prompted to sign in to their accounts 
+* Dependency: 4.3.2
+
+### 3.3.2 Create an account
+* Description: Option to create an account (user name, password, etc.)
+* Dependency: 4.1.1
+
+### 3.3.3 Forgot Password? (proposed)
+* Description: a user’s forgotten a password, they can request to reset their password if they know their email. Email will be sent for password reset instructions
+* Dependency: 4.1.1
+
+
 
 
 # 4. Prioritization
