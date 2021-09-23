@@ -37,7 +37,19 @@ User data and current auction listings will be stored in the database. User data
 ## 3.1 Front Page When Not Logged In
 ### 3.1.1 Profile Button/Sign In Link
 * Description: Users are directed to a user login or signup screen
-* Dependency: 4.3
+* Dependency: 3.3
+
+### 3.1.2 Product Browsing
+* Description: Products currently on auction will be displayed in some view (itemized or listing)
+* Dependency:
+
+### 3.1.3 Product Browsing Filters
+* Description:  This will give the user the option to narrow down their search by applying filters like price, college, category, rating and delivery methods
+* Dependency: 3.1.2
+
+### 3.1.4 Help Page Link
+* Description: Users will be redirected to this page. It will have most frequently asked questions and how to use the website. This will also have the description of return policy and disclosure policies
+* Dependency: N/A
 
 ## 3.2 Front Page when logged in
 ### 3.2.1 Profile Button/Sign in Link
