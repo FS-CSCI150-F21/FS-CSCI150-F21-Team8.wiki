@@ -34,6 +34,10 @@ The server will handle requests from the user and connect the client to the data
 User data and current auction listings will be stored in the database. User data that would need to be stored into the database would be: username, password, email, auction listings, and purchase history.
 
 # 3. Requirements / Features
+## 3.1 Front Page When Not Logged In
+### 3.1.1 Profile Button/Sign In Link
+* Description: Users are directed to a user login or signup screen
+* Dependency: 4.3
 
 # 4. Prioritization
 
