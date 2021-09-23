@@ -120,6 +120,17 @@ User data and current auction listings will be stored in the database. User data
 * Description: All contact information concerning website
 * Dependency: N/A
 
+
 # 4. Prioritization
 
+1. Database
+2. Landing/home page
+3. Login page
+4. Bidding system
+5. Profile System
+
 # 5. Diagrams
+
+* TODO: Use-case diagram
+* TODO: Database structure 
+* TODO: Client, database, server relationship
