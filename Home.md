@@ -39,6 +39,23 @@ User data and current auction listings will be stored in the database. User data
 * Description: Users are directed to a user login or signup screen
 * Dependency: 4.3
 
+## 3.2 Front Page when logged in
+### 3.2.1 Profile Button/Sign in Link
+* Description: this will show the logged user’s profile picture or avatar. 
+* Dependency: 4.3
+
+### 3.2.2 Create Product Listing Button
+* Description: This will be an option to create an auction listing for a product with all the necessary information.
+* Dependency: 4.3, 4.2
+### 3.2.3 Product Browsing
+* Description: Users can browse the products available on the website by the name. 
+* Dependency: 4.2.2
+
+### 3.2.4 Product Browsing Filters
+* Description:  See 4.1.3
+
+
+
 # 4. Prioritization
 
 # 5. Diagrams
