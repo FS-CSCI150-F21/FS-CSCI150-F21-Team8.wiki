@@ -79,6 +79,14 @@ User data and current auction listings will be stored in the database. User data
 * Description: a user’s forgotten a password, they can request to reset their password if they know their email. Email will be sent for password reset instructions
 * Dependency: 3.1.1
 
+## 3.4 Profile Page
+### 3.4.1 Profile/Personal Information
+* Description: This will allow users to customize usernames, update contact information, and change profile pictures/avatars
+* Dependency: 3.3
+### 3.4.2 Current bids / listings
+* Description: This will show the user’s current bids or auction listings.
+* Dependency: 3.6
+
 ## 3.6 Product Page (buyer and seller)
 ### 3.6.1 Product information
 * Description: Shows product information (description, picture, seller ratings)
