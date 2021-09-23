@@ -87,6 +87,11 @@ User data and current auction listings will be stored in the database. User data
 * Description: This will show the user’s current bids or auction listings.
 * Dependency: 3.6
 
+## 3.5 Seller’s Page/Posting a Product
+* Description: This page will allow a seller to upload images of their products, a product description, tags (filter purposes), and bid descriptions (length of bid time and starting bid)
+* Dependency: 4.2.2
+
+
 ## 3.6 Product Page (buyer and seller)
 ### 3.6.1 Product information
 * Description: Shows product information (description, picture, seller ratings)
