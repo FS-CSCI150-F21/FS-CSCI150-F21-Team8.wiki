@@ -42,30 +42,30 @@ User data and current auction listings will be stored in the database. User data
 ## 3.2 Front Page when logged in
 ### 3.2.1 Profile Button/Sign in Link
 * Description: this will show the logged user’s profile picture or avatar. 
-* Dependency: 4.3
+* Dependency: 3.3
 
 ### 3.2.2 Create Product Listing Button
 * Description: This will be an option to create an auction listing for a product with all the necessary information.
-* Dependency: 4.3, 4.2
+* Dependency: 3.3, 3.2
 ### 3.2.3 Product Browsing
 * Description: Users can browse the products available on the website by the name. 
-* Dependency: 4.2.2
+* Dependency: 3.2.2
 
 ### 3.2.4 Product Browsing Filters
-* Description:  See 4.1.3
+* Description:  See 3.1.3
 
 ## 3.3 Sign In Center
 ### 3.3.1 Sign in
 * Description: Users are prompted to sign in to their accounts 
-* Dependency: 4.3.2
+* Dependency: 3.3.2
 
 ### 3.3.2 Create an account
 * Description: Option to create an account (user name, password, etc.)
-* Dependency: 4.1.1
+* Dependency: 3.1.1
 
 ### 3.3.3 Forgot Password? (proposed)
 * Description: a user’s forgotten a password, they can request to reset their password if they know their email. Email will be sent for password reset instructions
-* Dependency: 4.1.1
+* Dependency: 3.1.1
 
 
 
