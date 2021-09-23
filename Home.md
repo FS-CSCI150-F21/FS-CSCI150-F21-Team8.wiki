@@ -41,7 +41,7 @@ User data and current auction listings will be stored in the database. User data
 
 ### 3.1.2 Product Browsing
 * Description: Products currently on auction will be displayed in some view (itemized or listing)
-* Dependency:
+* Dependency: N/A
 
 ### 3.1.3 Product Browsing Filters
 * Description:  This will give the user the option to narrow down their search by applying filters like price, college, category, rating and delivery methods
@@ -49,12 +49,12 @@ User data and current auction listings will be stored in the database. User data
 
 ### 3.1.4 Help Page Link
 * Description: Users will be redirected to this page. It will have most frequently asked questions and how to use the website. This will also have the description of return policy and disclosure policies
-* Dependency: N/A
+* Dependency: 3.7
 
 ## 3.2 Front Page when logged in
 ### 3.2.1 Profile Button/Sign in Link
 * Description: this will show the logged user’s profile picture or avatar. 
-* Dependency: 3.3
+* Dependency: 3.3.1
 
 ### 3.2.2 Create Product Listing Button
 * Description: This will be an option to create an auction listing for a product with all the necessary information.
@@ -89,22 +89,22 @@ User data and current auction listings will be stored in the database. User data
 
 ## 3.5 Seller’s Page/Posting a Product
 * Description: This page will allow a seller to upload images of their products, a product description, tags (filter purposes), and bid descriptions (length of bid time and starting bid)
-* Dependency: 4.2.2
+* Dependency: 3.2.2
 
 
 ## 3.6 Product Page (buyer and seller)
 ### 3.6.1 Product information
 * Description: Shows product information (description, picture, seller ratings)
-* Dependency: 4.6
+* Dependency: 3.6
 ### 3.6.2 Bid on item (buyer only)
 * Description: Give the buyer an option to bid on the item.
-* Dependency: 4.3
+* Dependency: 3.3
 ### 3.6.3 Accept bid (seller only)
 * Description: Allow the seller to accept the bid and close the listing.
-* Dependency: 4.3
+* Dependency: 3.3
 ### 3.6.4 Edit listing (seller only):
 * Description: Allow the seller to edit the product information or close the bid
-* Dependency: 4.3
+* Dependency: 3.3
 
 ## 3.7 Help Page
 ### 3.7.1 FAQ
