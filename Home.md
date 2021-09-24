@@ -120,6 +120,10 @@ User data and current auction listings will be stored in the database. User data
 * Description: All contact information concerning website
 * Dependency: N/A
 
+## 3.8 Create an account page
+* Description: This page will allow new users to sign up for the website. They will be required to provide a name, their email address, password, re-enter password. The password will have minimum character requirement.
+* Dependency: N/A
+
 
 # 4. Prioritization
 
