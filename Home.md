@@ -72,7 +72,7 @@ User data and current auction listings will be stored in the database. User data
 * Dependency: 3.3.2
 
 ### 3.3.2 Create an account
-* Description: Option to create an account (user name, password, etc.)
+* Description: Option to create an account (user name, password, etc.).
 * Dependency: 3.1.1
 
 ### 3.3.3 Forgot Password? (proposed)
