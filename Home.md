@@ -25,7 +25,7 @@ graduating. We will provide a website where only authorized students can access 
 ## 2.1 Product Components
 
 ### 2.1.1 The Client
-The website will act as the client for this project. The client will allow users to log in / create an account to access the website. Once a user is logged in, they will be able to put up auctions for their items or bid on items. 
+The website will act as the client for this project. The client will allow users to log in / create an account to access the website. Once a user is logged in, they will be able to upload items for auction or place bid on items.
 
 ### 2.1.2 The Server
 The server will handle requests from the user and connect the client to the database i.e.(Login system, Registration, Listings).
