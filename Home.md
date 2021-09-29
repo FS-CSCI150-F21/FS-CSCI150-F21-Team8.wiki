@@ -8,7 +8,7 @@ Team Members:
 * Francisco Ochoa
 * Whitney Brummet
 ## 1.2 Purpose
-The Bulldog Auction House is a place where students can sell and buy their school supplies. Students can bid on the items that are available on the website. The purpose of this website is to allow students to easily find school supplies at a better price and also get rid of the items that they no longer need. They can sell books, lab supplies, old furniture, etc. 
+The Bulldog Auction House is a place where students can sell and buy their school supplies. Students can bid on the items that are available on the website. The purpose of this website is to create a platform that allows students to easily find school supplies at a better price and also get rid of the items that they no longer need. They can sell books, lab supplies, old furniture, etc. 
 
 ## 1.3 Scope
 This website is mainly designed for college students and the students that are 
