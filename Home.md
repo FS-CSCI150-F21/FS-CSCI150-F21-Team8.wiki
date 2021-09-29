@@ -1,3 +1,6 @@
+# Welcome to Bulldog Auction House. The sections below details the scope of the project, features of the software, and all related items such as diagrams
+
+
 # 1. Introduction
 ## 1.1. Team Members
 
