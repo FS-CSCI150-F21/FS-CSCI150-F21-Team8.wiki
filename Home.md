@@ -1,28 +1,5 @@
 # Welcome to Bulldog Auction House. The sections below details the scope of the project, features of the software, and all related items such as diagrams
 
-
-# 1. Introduction
-## 1.1. Team Members
-
-Team Members:
-* Daniel Adam (Team lead) 
-* Gurleen Kaur
-* Brian Irineo
-* Francisco Ochoa
-* Whitney Brummet
-## 1.2 Purpose
-The Bulldog Auction House is a place where students can sell and buy their school supplies. Students can bid on the items that are available on the website. The purpose of this website is to create a platform that allows students to easily find school supplies at a better price and also get rid of the items that they no longer need. They can sell books, lab supplies, old furniture, etc. 
-
-## 1.3 Scope
-This website is mainly designed for college students and the students that are 
-graduating. We will provide a website where only authorized students can access the products and only authorized students can sell their product. Students will have access to a rating system, where they can rate their experience with the seller and the seller can rate their experience with the buyer, which will eventually help determine bad accounts. It will be a way to remove bad accounts from the website. If their average is less than a determined value, then their account will automatically be removed.  
-
-## 1.4 Key Terms
-* Verified user: person who will verify their identity using their email. 
-* Authorized user: person who acts as an administrator - they can suspend accounts, cancel auctions, etc. 
-* Rating system: users can rate their experience with the buyer and seller.
-* Auction system: method in which users post their products and buyers bid money on them
-
 # 2. Description
 
 ## 2.1 Product Components
