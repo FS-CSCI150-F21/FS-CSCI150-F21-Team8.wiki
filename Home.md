@@ -44,7 +44,7 @@ User data and current auction listings will be stored in the database. User data
 * Dependency: N/A
 
 ### 3.1.3 Product Browsing Filters
-* Description:  This will give the user the option to narrow down their search by applying filters like price, college, category, rating and delivery methods
+* Description:  This will give the user the option to narrow down their search by applying filters like price, college, category, rating and delivery methods.
 * Dependency: 3.1.2
 
 ### 3.1.4 Help Page Link
