@@ -76,7 +76,7 @@ User data and current auction listings will be stored in the database. User data
 * Dependency: 3.1.1
 
 ### 3.3.3 Forgot Password? (proposed)
-* Description: a user’s forgotten a password, they can request to reset their password if they know their email. Email will be sent for password reset instructions
+* Description: A user’s forgotten a password, they can request to reset their password if they know their email. Email will be sent for password reset instructions
 * Dependency: 3.1.1
 
 ## 3.4 Profile Page
