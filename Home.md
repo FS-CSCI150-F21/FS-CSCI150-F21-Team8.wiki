@@ -16,7 +16,7 @@ graduating. We will provide a website where only authorized students can access 
 
 ## 1.4 Key Terms
 * Verified user: person who will verify their identity using their email. 
-* Authorized user: person who can remove and manage the website. 
+* Authorized user: person who acts as an administrator - they can suspend accounts, cancel auctions, etc. 
 * Rating system: users can rate their experience with the buyer and seller.
 * Auction system: method in which users post their products and buyers bid money on them
 
