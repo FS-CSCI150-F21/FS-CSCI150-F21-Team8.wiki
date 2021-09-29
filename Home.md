@@ -40,7 +40,7 @@ User data and current auction listings will be stored in the database. User data
 * Dependency: 3.3
 
 ### 3.1.2 Product Browsing
-* Description: Products currently on auction will be displayed in some view (itemized or listing)
+* Description: Products currently on auction will be displayed in some view (itemized or listing).
 * Dependency: N/A
 
 ### 3.1.3 Product Browsing Filters
