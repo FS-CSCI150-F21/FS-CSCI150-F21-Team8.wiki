@@ -12,7 +12,7 @@ The Bulldog Auction House is a place where students can sell and buy their schoo
 
 ## 1.3 Scope
 This website is mainly designed for college students and the students that are 
-graduating. We will provide a website where only authorized students can access the products and only authorized students can sell their product. They will have a rating system, where they can rate their experience with the seller and the seller can rate their experience with the buyer, which will eventually help determine bad accounts. It will be a way to remove bad accounts from the website. If their average is less than a determined value, then their account will automatically be removed.  
+graduating. We will provide a website where only authorized students can access the products and only authorized students can sell their product. Students will have access to a rating system, where they can rate their experience with the seller and the seller can rate their experience with the buyer, which will eventually help determine bad accounts. It will be a way to remove bad accounts from the website. If their average is less than a determined value, then their account will automatically be removed.  
 
 ## 1.4 Key Terms
 * Verified user: person who will verify their identity using their email. 
